@@ -85,6 +85,8 @@ Hi, I'm Naman. I love writing code, especially when the problem is still a mess.
 
 ### 📖 Latest field notes
 <!-- BLOG-POST-LIST:START -->
+- [Exactly one provider gets the job: first-accept-wins in Postgres](https://naman-gururani.github.io/blog/exactly-one-provider-gets-the-job/)
+- [Searching in Hinglish: typo-proof search in plain Postgres](https://naman-gururani.github.io/blog/searching-in-hinglish/)
 - [Building a portfolio you can walk around](https://naman-gururani.github.io/blog/building-a-portfolio-thats-a-game/)
 <!-- BLOG-POST-LIST:END -->
 
