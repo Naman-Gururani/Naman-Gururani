@@ -21,7 +21,7 @@ Hi, I'm Naman. I love writing code, especially when the problem is still a mess.
 <a href="mailto:gururaninaman@gmail.com"><code>&nbsp;EMAIL&nbsp;</code></a>
 </div>
 
-### 🏝 Now
+### 📍 Now
 
 <table>
 <tr>
@@ -83,7 +83,7 @@ Hi, I'm Naman. I love writing code, especially when the problem is still a mess.
   <img alt="Contributions card: the last fifty-two weeks as a grid, one square per day." src="assets/card-heatmap-light.svg" width="100%">
 </picture>
 
-### 📖 Latest field notes
+### 📖 From the blog
 <!-- BLOG-POST-LIST:START -->
 - [Exactly one provider gets the job: first-accept-wins in Postgres](https://naman-gururani.github.io/blog/exactly-one-provider-gets-the-job/)
 - [Searching in Hinglish: typo-proof search in plain Postgres](https://naman-gururani.github.io/blog/searching-in-hinglish/)
