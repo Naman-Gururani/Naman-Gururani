@@ -35,7 +35,7 @@ Hi, I'm Naman. I love writing code, especially when the problem is still a mess.
 <td width="50%" valign="top">
 <ul>
 <li>Building <b>Enlacey</b> — an all-category on-demand services + jobs marketplace for Haldwani.</li>
-<li>Contributing to open source: 3 PRs merged so far, in <a href="https://github.com/conductor-oss/conductor/pull/1654">Conductor</a>, <a href="https://github.com/docling-project/docling-java/pull/691">Docling Java</a> and <a href="https://github.com/docling-project/docling/pull/4340">Docling</a>.</li>
+<li>Contributing to open source, with merged PRs in projects like <a href="https://github.com/docling-project/docling/pull/5668">Docling</a> and <a href="https://github.com/conductor-oss/conductor/pull/1654">Conductor</a> (<a href="https://github.com/search?q=author%3ANaman-Gururani+is%3Apr+is%3Amerged+-user%3ANaman-Gururani&amp;type=pullrequests">see them all</a>).</li>
 <li>Open to new opportunities in backend, data and full-stack. If you have one, <a href="mailto:gururaninaman@gmail.com">email me</a>.</li>
 </ul>
 </td>
